@@ -1,4 +1,4 @@
-# Justin Kepenek
+# Justin
 
 Software Engineering student and developer based in Germany. Focused on building clean, high-performance cross-platform mobile applications and digital solutions.
 
