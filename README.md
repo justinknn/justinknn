@@ -6,7 +6,7 @@ Software Engineering student and developer based in Germany. Focused on building
 
 ### Current Focus
 
-* **Building** [Keepo](https://apps.apple.com/de/app/keepo-lebensmittel-rezepte/id6753361821) — an AI-driven smart assistant for food tracking and recipe generation.[cite: 1]
+* **Building** [Keepo](https://apps.apple.com/de/app/keepo-lebensmittel-rezepte/id6753361821) — an AI-driven smart assistant for food tracking and recipe generation.
 * **Founder & Developer** at `wearetho` — digitalizing processes and software development.
 * **Working Student** — CarIT Security project management & data analytics.
 
