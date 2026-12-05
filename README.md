@@ -18,6 +18,7 @@ I build cross-platform mobile apps, web products and small tools that save time.
 | Project | What it is | Stack |
 |---|---|---|
 | **[outlook-mcp](https://github.com/justinknn/outlook-mcp)** | Local MCP server that gives Claude access to every mailbox in classic Outlook, without passwords or API keys | Python, MCP |
+| **[Relay](https://github.com/justinknn/socialmedia)** | Desktop app with all social networks in one window, split view and a local usage dashboard | Electron, React |
 | **[lockdash](https://github.com/justinknn/lockdash)** | Calendar and tasks rendered as an iOS lock-screen wallpaper, updated by a Shortcut | Next.js, Satori |
 | **[wc2026](https://github.com/justinknn/wc2026)** | Live World Cup 2026 bracket with group tables, FIFA tiebreakers and Annex C third-place logic | Next.js, React Query |
 | **[Dino Valley](https://github.com/justinknn/threejs-webgl)** | Playable 3D portfolio: walk a dinosaur through a procedurally generated valley | Three.js, GSAP |
